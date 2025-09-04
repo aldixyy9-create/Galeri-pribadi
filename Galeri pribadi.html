@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeri Pribadi Aldi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 1em;
+      text-align: center;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      padding: 20px;
+    }
+    .photo-card {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+    .photo-card:hover {
+      transform: scale(1.03);
+    }
+    .photo-card img {
+      width: 100%;
+      height: auto;
+    }
+    .photo-card .info {
+      padding: 10px;
+    }
+    .photo-card .info h3 {
+      margin: 0 0 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 1em;
+      background-color: #333;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Galeri Pribadi Aldi</h1>
+    <p>Selamat datang di koleksi foto pribadi saya</p>
+  </header>
+
+  <section class="gallery">
+    <div class="photo-card">
+      <img src="Keluarga_1.jpg" alt="Foto 1">
+      <div class="info">
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <img src="Keluarga_2.jpg" alt="Foto 2">
+      <div class="info">
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <img src="Keluarga_3.jpg" alt="Foto 3">
+      <div class="info">
+      </div>
+    </div>
+
+    <!-- Tambahkan foto lainnya di bawah ini -->
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Aldi. Semua hak dilindungi.</p>
+  </footer>
+</body>
+</html>
